@@ -1,0 +1,11 @@
+{
+  "trainable_parameters": 946176,
+  "seconds": 563.6813644460001,
+  "peak_allocated_gib": 5.893045902252197,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "steps": 1200,
+  "seed": 42,
+  "stage": "sft",
+  "resumed": false,
+  "timing_scope": "last process segment if resumed; otherwise entire training"
+}

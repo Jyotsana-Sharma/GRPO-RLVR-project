@@ -1,0 +1,30 @@
+r14_sft_v9_reasoning: 946,176 trainable LoRA parameters (r=14, alpha=28, targets=['q_proj', 'v_proj'], cap 1,000,000)
+r14_v11_seed123_grpo: 946,176 trainable LoRA parameters (r=14, alpha=28, targets=['q_proj', 'v_proj'], cap 1,000,000)
+
+SFT only (reasoning warm start)
+  overall 296/300 (98.67%)
+  easy 100/100 (100%)  medium 99/100 (99%)  hard 97/100 (97%)
+  [N + N] 50/50  [N - N] 50/50  [N * N] 49/50  [N + N * N] 50/50  [(N - N) * N] 49/50  [N * N - N] 48/50  invalid 0
+
+Final: SFT + GRPO (V11)
+  overall 296/300 (98.67%)
+  easy 100/100 (100%)  medium 100/100 (100%)  hard 96/100 (96%)
+  [N + N] 50/50  [N - N] 50/50  [N * N] 50/50  [N + N * N] 50/50  [(N - N) * N] 49/50  [N * N - N] 47/50  invalid 0
+
+GRPO contribution on validation: 296/300 -> 296/300 (+0.00 points)
+  fixed by GRPO: ['validation_0014', 'validation_0191']
+  broken by GRPO: ['validation_0107', 'validation_0211']
+
+Wrong answers of the final model:
+  validation_0095  57 * 79 - 22 = 4481  predicted 4581
+    57 * 7 = 409 | 409 * 10 = 4090 | 57 * 9 = 513 | 4090 + 513 = 4603 | 4603 - 22 = 4581 | FINAL: 4581
+  validation_0107  (53 - 34) * 8 = 152  predicted 72
+    53 - 34 = 9 | 9 * 8 = 72 | FINAL: 72
+  validation_0108  78 * 97 - 68 = 7498  predicted 7508
+    78 * 9 = 702 | 702 * 10 = 7020 | 78 * 7 = 546 | 7020 + 546 = 7566 | 7566 - 68 = 7508 | FINAL: 7508
+  validation_0211  48 * 64 - 67 = 3005  predicted 2905
+    48 * 6 = 288 | 288 * 10 = 2880 | 48 * 4 = 192 | 2880 + 192 = 3072 | 3072 - 67 = 2905 | FINAL: 2905
+
+GRPO log: 120 logging points; mean reward 0.9961 (min 0.955); mean fraction of zero-std groups 0.977; logging points with any reward variance: 23
+
+Figures and tables written to docs/reports/.

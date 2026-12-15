@@ -1,0 +1,44 @@
+{
+  "stage": "sft",
+  "steps": 1200,
+  "seed": 42,
+  "schedule": "curriculum",
+  "start_progress": 0.0,
+  "learning_rate": 0.0001,
+  "group": 8,
+  "temperature": 1.0,
+  "beta": 0.02,
+  "save_every": 50,
+  "init_adapter": null,
+  "rows_per_optimizer_step": 32,
+  "plan_sha256": "73a934124f9696a60faeea007df64d7323902b641eca49f12983f5a7c1d119c9",
+  "lr_scheduler_type": "restart",
+  "warmup_ratio": 0.05,
+  "lr_phases": [
+    [
+      0.0,
+      0.1,
+      1.0
+    ],
+    [
+      0.1,
+      0.35,
+      1.0
+    ],
+    [
+      0.35,
+      0.7,
+      1.0
+    ],
+    [
+      0.7,
+      1.0,
+      0.5
+    ]
+  ],
+  "lr_floor": 0.1,
+  "prompt": "Calculate EXPRESSION. Use standard order of operations. Write short equations showing intermediate results. For a two-digit multiplier, multiply by its tens digit, multiply that result by 10, multiply by its ones digit, and add the partial products. End with exactly one separate line FINAL: followed by the integer answer.",
+  "max_new_tokens": 128,
+  "trace_version": "partial-products-v1",
+  "training_trace_sha256": "196fb1cb1086c7e20aec5403660c3a455bcdee98c17b5a75758ff12cb6fe00a6"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "r14_sft_v9_reasoning",
+  "description": "Worked-solution SFT warm start: rank-14 Q/V LoRA, 1,200 steps x 32 rows, ordered curriculum, cosine restarts",
+  "stage": "sft",
+  "args": {
+    "steps": 1200,
+    "lr": 0.0001,
+    "schedule": "curriculum",
+    "lr_policy": "restart",
+    "start_progress": 0.0,
+    "seed": 42,
+    "save_every": 50
+  }
+}

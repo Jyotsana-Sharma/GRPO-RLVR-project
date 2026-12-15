@@ -1,0 +1,14 @@
+# Versions used for every reported run (NYU HPC: Python 3.9.18, CUDA 12.6, NVIDIA A100-SXM4-40GB).
+# src/train.py refuses to train with any other transformers / TRL version. The full frozen
+# environment is in requirements.lock.txt.
+torch==2.7.1
+transformers==4.52.4
+trl==0.18.1
+peft==0.15.2
+accelerate==1.7.0
+datasets==3.6.0
+# Analysis, figures and the results notebook (CPU)
+safetensors==0.7.0
+matplotlib==3.9.4
+pandas==2.3.3
+notebook

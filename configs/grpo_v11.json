@@ -1,0 +1,18 @@
+{
+  "name": "r14_v11_seed123_grpo",
+  "description": "Final GRPO (V11) from the SFT adapter: 600 steps x 2 prompts x 8 samples, T=1.0, beta=0.02, course reward, curriculum from 35%",
+  "stage": "grpo",
+  "args": {
+    "init_adapter": "checkpoints/r14_sft_v9_reasoning/adapter",
+    "steps": 600,
+    "lr": 2e-05,
+    "schedule": "curriculum",
+    "lr_policy": "restart",
+    "start_progress": 0.35,
+    "group": 8,
+    "temperature": 1.0,
+    "beta": 0.02,
+    "seed": 123,
+    "save_every": 50
+  }
+}
