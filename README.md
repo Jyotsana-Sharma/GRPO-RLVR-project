@@ -2,7 +2,6 @@
 
 Qwen2.5-0.5B-Instruct adapted to integer arithmetic with a worked-solution SFT warm start and GRPO, under a 1 million trainable-parameter constraint.
 
-**Team:** Jyotsana Sharma (js15588), Mahima Mariah (mx2431), Carlin Joseph (cj2803). NYU Deep Learning, Fall 2026, Project 2.
 
 ---
 
